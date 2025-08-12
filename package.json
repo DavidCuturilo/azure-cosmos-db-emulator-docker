@@ -1,0 +1,22 @@
+{
+  "name": "azure-cosmos-db-emulator-docker",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --w",
+    "vitest": "vitest",
+    "start": "npx tsc && node dist/**/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@testcontainers/azure-cosmosdb-emulator": "^11.5.1",
+    "@testcontainers/azurite": "^11.5.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
